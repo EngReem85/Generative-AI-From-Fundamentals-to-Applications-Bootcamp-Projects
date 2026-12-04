@@ -19,6 +19,10 @@ Python · TensorFlow · Keras · CNN · MNIST
 
 [→ Explore the Project](./MNIST_CNN_Classifier)
 
+<p align="center"><img src="assets/mnist-cnn-classifier.jpg" alt="MNIST CNN Classifier app" width="85%"></p>
+
+**Live demo:** [MNIST CNN Classifier on Hugging Face](https://huggingface.co/spaces/EngReem85/MNIST_CNN_Classifier)
+
 ---
 
 ### 02. RAG — First System Lab
@@ -59,6 +63,10 @@ The playground provides a hands-on way to explore how Transformer-based models p
 Python · Transformers · Deep Learning
 
 [→ Explore the Project](./Transformer_Playground)
+
+<p align="center"><img src="assets/transformer-playground.jpg" alt="Transformer Playground app" width="85%"></p>
+
+**Live demo:** [Transformer Playground on Hugging Face](https://huggingface.co/spaces/EngReem85/Transformer_Playground)
 
 ---
 
