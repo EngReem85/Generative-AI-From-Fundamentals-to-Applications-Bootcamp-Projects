@@ -32,7 +32,7 @@ It also includes different evaluation scenarios such as ambiguous, multi-part, m
 **Technologies:**
 Python · Embeddings · Vector Search · RAG · LLMs · Streamlit
 
-[→ Explore the Project](./RAG_First_System_Lab/mnt/data/rag_lab)
+[→ Explore the Project](./RAG_First_System_Lab)
 
 ---
 

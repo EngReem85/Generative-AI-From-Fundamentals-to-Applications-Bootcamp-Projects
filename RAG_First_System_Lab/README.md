@@ -39,7 +39,7 @@ The first launch downloads the models and may take a few minutes.
 ## Files
 
 ```text
-rag_lab/
+RAG_First_System_Lab/
 ├── app/streamlit_app.py       # Streamlit UI
 ├── rag/
 │   ├── pipeline.py             # End-to-end RAG pipeline
